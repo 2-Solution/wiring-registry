@@ -1,0 +1,14 @@
+services:
+  wiring-registry:
+    build: .
+    ports:
+      - "127.0.0.1:8787:8080"
+    environment:
+      Wiring__AdminKey: ${WIRING_ADMIN_KEY:?set WIRING_ADMIN_KEY in the environment}
+      Wiring__PublicHost: ${PUBLIC_HOST:-}
+    volumes:
+      - wiring-data:/data
+    restart: unless-stopped
+
+volumes:
+  wiring-data:

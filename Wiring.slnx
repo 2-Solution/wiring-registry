@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Wiring.Registry/Wiring.Registry.csproj" />
+  <Project Path="tests/Wiring.Registry.Tests/Wiring.Registry.Tests.csproj" />
+</Solution>
